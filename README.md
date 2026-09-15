@@ -13,7 +13,6 @@ interactive chart.
 * Implemented react lazy loading for beter performance.
 * **Technology Stack: ReactJS, CSS, MaterialUI, Firebase, ChartJS, React Context API**
 
-
 # Screenshots
 ## Homepage
 ![Screenshot (1017)](https://user-images.githubusercontent.com/109795529/219327985-4949b2d9-f79d-4b76-9243-df3eb40dd4e0.png)
